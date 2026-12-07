@@ -18,7 +18,7 @@ A simple command-line interface (CLI) tool written in Python to generate secure 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/zen-Hikari/Password-Generator.git
    cd Password-Generator
    ```
 
